@@ -6,7 +6,7 @@ cssclasses:
 
 # 新紀元社
 
-**34件**（読み確認済み 0件・未整理・未確認 34件）
+**35件**（読み確認済み 0件・未整理・未確認 35件）
 
 
 ## 未整理・未確認
@@ -37,6 +37,7 @@ cssclasses:
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 32 ヴァンパイア|Truth In Fantasy 32 ヴァンパイア]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 34 モンスター退治 魔物を倒した英雄たち|Truth In Fantasy 34 モンスター退治 魔物を倒した英雄たち]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 39 聖剣伝説 2|Truth In Fantasy 39 聖剣伝説 2]]
+- [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 41 古代遺跡|Truth In Fantasy 41 古代遺跡]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 44 星空の神々 全天88星座の神話･伝承|Truth In Fantasy 44 星空の神々 全天88星座の神話･伝承]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 45 剣豪|Truth In Fantasy 45 剣豪]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 47 鬼|Truth In Fantasy 47 鬼]]
