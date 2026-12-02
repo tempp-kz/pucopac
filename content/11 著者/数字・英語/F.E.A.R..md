@@ -18,4 +18,5 @@ AI生成: true
 
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 30 聖剣伝説|Truth In Fantasy 30 聖剣伝説]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 39 聖剣伝説 2|Truth In Fantasy 39 聖剣伝説 2]]
+- [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 52 密教曼荼羅 如来・菩薩・明王・天|Truth In Fantasy 52 密教曼荼羅 如来・菩薩・明王・天]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 53 コスチューム 中世衣装カタログ|Truth In Fantasy 53 コスチューム 中世衣装カタログ]]

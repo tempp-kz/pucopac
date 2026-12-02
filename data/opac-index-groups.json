@@ -2501,6 +2501,30 @@
       "match": "item",
       "kind": "magazine",
       "publisher": "",
+      "groupName": "古文書研究",
+      "readingPrefix": "コモンジョ ケンキュウ",
+      "basis": {
+        "opacId": "B004701"
+      },
+      "batchId": "141D1670F929",
+      "confirmedAt": "2026-12-01T21:16:43.486Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "古文書研究",
+      "readingPrefix": "コモンジョ ケンキュウ",
+      "basis": {
+        "opacId": "B004702"
+      },
+      "batchId": "141D1670F929",
+      "confirmedAt": "2026-12-01T21:16:43.486Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
       "groupName": "歴史読本事典シリーズ",
       "readingPrefix": "レキシ ドクホン ジテン シリーズ",
       "basis": {
@@ -2520,6 +2544,78 @@
       },
       "batchId": "954AA4D441CC",
       "confirmedAt": "2026-11-22T19:47:03.641Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "歴史",
+      "readingPrefix": "レキシ",
+      "basis": {
+        "opacId": "B004968"
+      },
+      "batchId": "141D1670F929",
+      "confirmedAt": "2026-12-01T21:16:43.486Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "国立歴史民俗博物館研究報告",
+      "readingPrefix": "コクリツ レキシ ミンゾク ハクブツカン ケンキュウ ホウコク",
+      "basis": {
+        "opacId": "B004971"
+      },
+      "batchId": "141D1670F929",
+      "confirmedAt": "2026-12-01T21:16:43.486Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "国立歴史民俗博物館研究報告",
+      "readingPrefix": "コクリツ レキシ ミンゾク ハクブツカン ケンキュウ ホウコク",
+      "basis": {
+        "opacId": "B004972"
+      },
+      "batchId": "141D1670F929",
+      "confirmedAt": "2026-12-01T21:16:43.486Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "国立歴史民俗博物館研究報告",
+      "readingPrefix": "コクリツ レキシ ミンゾク ハクブツカン ケンキュウ ホウコク",
+      "basis": {
+        "opacId": "B004973"
+      },
+      "batchId": "141D1670F929",
+      "confirmedAt": "2026-12-01T21:16:43.486Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "国立歴史民俗博物館研究報告",
+      "readingPrefix": "コクリツ レキシ ミンゾク ハクブツカン ケンキュウ ホウコク",
+      "basis": {
+        "opacId": "B004974"
+      },
+      "batchId": "141D1670F929",
+      "confirmedAt": "2026-12-01T21:16:43.486Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "国立歴史民俗博物館研究報告",
+      "readingPrefix": "コクリツ レキシ ミンゾク ハクブツカン ケンキュウ ホウコク",
+      "basis": {
+        "opacId": "B004975"
+      },
+      "batchId": "141D1670F929",
+      "confirmedAt": "2026-12-01T21:16:43.486Z"
     },
     {
       "match": "item",
