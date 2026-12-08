@@ -4876,18 +4876,6 @@
     {
       "match": "item",
       "kind": "series",
-      "publisher": "03 シリーズ 出版社順/さ/時事通信社",
-      "groupName": "近世日本国民史",
-      "readingPrefix": "キンセイ ニホン コクミンシ",
-      "basis": {
-        "opacId": "B002132"
-      },
-      "batchId": "097BE61A00FB",
-      "confirmedAt": "2026-11-17T12:15:46.678Z"
-    },
-    {
-      "match": "item",
-      "kind": "series",
       "publisher": "03 シリーズ 出版社順/さ/社会思想社",
       "groupName": "日本古代文化の探求",
       "readingPrefix": "ニホン コダイ ブンカ ノ タンキュウ",
