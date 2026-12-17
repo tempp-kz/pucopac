@@ -6,15 +6,38 @@ cssclasses:
 
 # 新紀元社
 
-**37件**（読み確認済み 0件・未整理・未確認 37件）
+**37件**（読み確認済み 37件・未整理・未確認 0件）
 
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [[#F FILES\|F FILES]]　4件 | [[#Truth In Game\|Truth In Game]]　1件 | [[#Truth In History\|Truth In History]]　2件 | [[#Truth In Fantasy\|Truth In Fantasy]]　30件 |
 
-## 未整理・未確認
+## F FILES
+
+4件
 
 - [[03 シリーズ 出版社順/さ/新紀元社/F FILES 004 図解 錬金術|F FILES 004 図解 錬金術]]
 - [[03 シリーズ 出版社順/さ/新紀元社/F FILES 007 図解 近接武器|F FILES 007 図解 近接武器]]
-- [[03 シリーズ 出版社順/さ/新紀元社/F FILES 018 図解日本の装|F FILES 018 図解日本の装]]
+- [[03 シリーズ 出版社順/さ/新紀元社/F FILES 018 図解日本の装束|F FILES 018 図解日本の装束]]
 - [[03 シリーズ 出版社順/さ/新紀元社/F FILES 025 図解 ミリタリーアイテム|F FILES 025 図解 ミリタリーアイテム]]
+
+## Truth In Game
+
+1件
+
+- [[03 シリーズ 出版社順/さ/新紀元社/Truth In Game 5 中国拳法のすべて|Truth In Game 5 中国拳法のすべて]]
+
+## Truth In History
+
+2件
+
+- [[03 シリーズ 出版社順/さ/新紀元社/Truth In History 7 史記・春秋戦国人物事典|Truth In History 7 史記・春秋戦国人物事典]]
+- [[03 シリーズ 出版社順/さ/新紀元社/Truth In History 9 戦術 名将たちの戦場|Truth In History 9 戦術 名将たちの戦場]]
+
+## Truth In Fantasy
+
+30件
+
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 1 幻想世界の住人たち|Truth In Fantasy 1 幻想世界の住人たち]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 2 幻の戦士たち|Truth In Fantasy 2 幻の戦士たち]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 3 魔術師の饗宴|Truth In Fantasy 3 魔術師の饗宴]]
@@ -25,8 +48,8 @@ cssclasses:
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 9 幻想世界の住人たち 4 日本編|Truth In Fantasy 9 幻想世界の住人たち 4 日本編]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 10 タオの神々|Truth In Fantasy 10 タオの神々]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 11 インド曼陀羅大陸 神々・魔族・半神・精霊|Truth In Fantasy 11 インド曼陀羅大陸 神々・魔族・半神・精霊]]
-- [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 11 魔術への旅|Truth In Fantasy 11 魔術への旅]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 13 武器と防具 中国編|Truth In Fantasy 13 武器と防具 中国編]]
+- [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 14 魔術への旅|Truth In Fantasy 14 魔術への旅]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 15 武器と防具 日本編|Truth In Fantasy 15 武器と防具 日本編]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 17 天使|Truth In Fantasy 17 天使]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 18 堕天使 悪魔たちのプロフィール|Truth In Fantasy 18 堕天使 悪魔たちのプロフィール]]
@@ -45,6 +68,3 @@ cssclasses:
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 48 妖精|Truth In Fantasy 48 妖精]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 52 密教曼荼羅 如来・菩薩・明王・天|Truth In Fantasy 52 密教曼荼羅 如来・菩薩・明王・天]]
 - [[03 シリーズ 出版社順/さ/新紀元社/Truth In Fantasy 53 コスチューム 中世衣装カタログ|Truth In Fantasy 53 コスチューム 中世衣装カタログ]]
-- [[03 シリーズ 出版社順/さ/新紀元社/Truth In Game 5 中国拳法のすべて|Truth In Game 5 中国拳法のすべて]]
-- [[03 シリーズ 出版社順/さ/新紀元社/Truth In History 7 史記・春秋戦国人物事典|Truth In History 7 史記・春秋戦国人物事典]]
-- [[03 シリーズ 出版社順/さ/新紀元社/Truth In History 9 戦術 名将たちの戦場|Truth In History 9 戦術 名将たちの戦場]]

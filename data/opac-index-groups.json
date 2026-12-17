@@ -2991,6 +2991,18 @@
     },
     {
       "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "説話文学研究",
+      "readingPrefix": "セツワ ブンガク ケンキュウ",
+      "basis": {
+        "opacId": "B005393"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
       "kind": "series",
       "publisher": "03 シリーズ 出版社順/な/日本放送出版協会",
       "groupName": "NHK 歴史への招待",
@@ -5200,6 +5212,18 @@
     {
       "match": "item",
       "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新泉社",
+      "groupName": "遺跡を学ぶ",
+      "readingPrefix": "イセキ ヲ マナブ",
+      "basis": {
+        "opacId": "B002127"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
       "publisher": "03 シリーズ 出版社順/さ/三省堂",
       "groupName": "人間の世界歴史",
       "readingPrefix": "ニンゲン ノ セカイレキシ",
@@ -5740,6 +5764,438 @@
     {
       "match": "item",
       "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/小学館",
+      "groupName": "日本民俗文化大系",
+      "readingPrefix": "ニホン ミンゾク ブンカ タイケイ",
+      "basis": {
+        "opacId": "B002175"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/小学館",
+      "groupName": "日本民俗文化大系",
+      "readingPrefix": "ニホン ミンゾク ブンカ タイケイ",
+      "basis": {
+        "opacId": "B002176"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/昌平社",
+      "groupName": "郷土史事典",
+      "readingPrefix": "キョウドシ ジテン",
+      "basis": {
+        "opacId": "B002177"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/昌平社",
+      "groupName": "郷土史事典",
+      "readingPrefix": "キョウドシ ジテン",
+      "basis": {
+        "opacId": "B002178"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/昌平社",
+      "groupName": "郷土史事典",
+      "readingPrefix": "キョウドシ ジテン",
+      "basis": {
+        "opacId": "B002179"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/昌平社",
+      "groupName": "郷土史事典",
+      "readingPrefix": "キョウドシ ジテン",
+      "basis": {
+        "opacId": "B002180"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "F FILES",
+      "readingPrefix": "エフ ファイルズ",
+      "basis": {
+        "opacId": "B002181"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "F FILES",
+      "readingPrefix": "エフ ファイルズ",
+      "basis": {
+        "opacId": "B002182"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "F FILES",
+      "readingPrefix": "エフ ファイルズ",
+      "basis": {
+        "opacId": "B002183"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002184"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002185"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002186"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002187"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002188"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002189"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002190"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002191"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002192"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002193"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002194"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002195"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002196"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002197"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002198"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002199"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002200"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002201"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002202"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002203"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002204"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002205"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002206"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002207"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In History",
+      "readingPrefix": "トゥルース イン ヒストリー",
+      "basis": {
+        "opacId": "B002208"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In History",
+      "readingPrefix": "トゥルース イン ヒストリー",
+      "basis": {
+        "opacId": "B002209"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新曜社",
+      "groupName": "叢書史層を掘る",
+      "readingPrefix": "ソウショ シソウ ヲ ホル",
+      "basis": {
+        "opacId": "B002210"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
       "publisher": "03 シリーズ 出版社順/あ/岩崎美術社",
       "groupName": "民俗民芸双書",
       "readingPrefix": "ミンゾク ミンゲイ ソウショ",
@@ -5952,6 +6408,30 @@
       },
       "batchId": "954AA4D441CC",
       "confirmedAt": "2026-11-22T19:47:03.641Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002773"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B002774"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
     },
     {
       "match": "item",
@@ -6192,6 +6672,18 @@
       },
       "batchId": "954AA4D441CC",
       "confirmedAt": "2026-11-22T19:47:03.641Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/小学館",
+      "groupName": "能楽入門",
+      "readingPrefix": "ノウガク ニュウモン",
+      "basis": {
+        "opacId": "B003107"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
     },
     {
       "match": "item",
@@ -6468,6 +6960,30 @@
       },
       "batchId": "954AA4D441CC",
       "confirmedAt": "2026-11-22T19:47:03.641Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/小学館",
+      "groupName": "能楽入門",
+      "readingPrefix": "ノウガク ニュウモン",
+      "basis": {
+        "opacId": "B003659"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/小学館",
+      "groupName": "能楽入門",
+      "readingPrefix": "ノウガク ニュウモン",
+      "basis": {
+        "opacId": "B003660"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
     },
     {
       "match": "item",
@@ -7012,6 +7528,18 @@
     {
       "match": "item",
       "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B004269"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
       "publisher": "03 シリーズ 出版社順/か/近藤出版社",
       "groupName": "日本史小百科",
       "readingPrefix": "ニホンシショウヒャッカ",
@@ -7216,6 +7744,42 @@
     {
       "match": "item",
       "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/河出書房新社",
+      "groupName": "世界の歴史",
+      "readingPrefix": "セカイ ノ レキシ",
+      "basis": {
+        "opacId": "B004717"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/河出書房新社",
+      "groupName": "世界性学全集",
+      "readingPrefix": "セカイ セイガク ゼンシュウ",
+      "basis": {
+        "opacId": "B004718"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/社会思想社",
+      "groupName": "日本古代文化の探究",
+      "readingPrefix": "ニホン コダイ ブンカ ノ タンキュウ",
+      "basis": {
+        "opacId": "B004719"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
       "publisher": "03 シリーズ 出版社順/さ/集英社",
       "groupName": "本と日本史",
       "readingPrefix": "ホン ト ニホンシ",
@@ -7224,6 +7788,18 @@
       },
       "batchId": "954AA4D441CC",
       "confirmedAt": "2026-11-22T19:47:03.641Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "F FILES",
+      "readingPrefix": "エフ ファイルズ",
+      "basis": {
+        "opacId": "B004721"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
     },
     {
       "match": "item",
@@ -7240,6 +7816,42 @@
     {
       "match": "item",
       "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/講談社",
+      "groupName": "日本の歴史",
+      "readingPrefix": "ニホン ノ レキシ",
+      "basis": {
+        "opacId": "B004790"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/三省堂",
+      "groupName": "人間の世界歴史",
+      "readingPrefix": "ニンゲン ノ セカイレキシ",
+      "basis": {
+        "opacId": "B004791"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Game",
+      "readingPrefix": "トゥルース イン ゲーム",
+      "basis": {
+        "opacId": "B004792"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
       "publisher": "03 シリーズ 出版社順/あ/旺文社",
       "groupName": "現代視点・中国の群像",
       "readingPrefix": "ゲンダイ シテン チュウゴク ノ グンゾウ",
@@ -7248,6 +7860,90 @@
       },
       "batchId": "F8CD93887DEA",
       "confirmedAt": "2026-12-12T05:05:01.199Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/鹿島研究出版会",
+      "groupName": "物語 ものの建築史",
+      "readingPrefix": "モノガタリ モノ ノ ケンチクシ",
+      "basis": {
+        "opacId": "B004979"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/集英社",
+      "groupName": "人物中国の歴史",
+      "readingPrefix": "ジンブツ チュウゴク ノ レキシ",
+      "basis": {
+        "opacId": "B004980"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/集英社",
+      "groupName": "人物中国の歴史",
+      "readingPrefix": "ジンブツ チュウゴク ノ レキシ",
+      "basis": {
+        "opacId": "B004981"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/集英社",
+      "groupName": "人物中国の歴史",
+      "readingPrefix": "ジンブツ チュウゴク ノ レキシ",
+      "basis": {
+        "opacId": "B004982"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B004983"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B005071"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新紀元社",
+      "groupName": "Truth In Fantasy",
+      "readingPrefix": "トゥルース イン ファンタジー",
+      "basis": {
+        "opacId": "B005072"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
     },
     {
       "match": "item",
@@ -7276,6 +7972,78 @@
     {
       "match": "item",
       "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/角川書店",
+      "groupName": "日本怪奇幻想紀行",
+      "readingPrefix": "ニホン カイキ ゲンソウ キコウ",
+      "basis": {
+        "opacId": "B005210"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/近藤出版社",
+      "groupName": "日本史小百科",
+      "readingPrefix": "ニホンシショウヒャッカ",
+      "basis": {
+        "opacId": "B005211"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/光文社",
+      "groupName": "ミリタリー・イラストレイテッド",
+      "readingPrefix": "ミリタリー イラストレイテッド",
+      "basis": {
+        "opacId": "B005212"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/や/有斐閣",
+      "groupName": "講座日本近世史",
+      "readingPrefix": "コウザ ニホン キンセイシ",
+      "basis": {
+        "opacId": "B005213"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/集英社",
+      "groupName": "中国の都城",
+      "readingPrefix": "チュウゴク ノ トジョウ",
+      "basis": {
+        "opacId": "B005214"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/集英社",
+      "groupName": "中国の都城",
+      "readingPrefix": "チュウゴク ノ トジョウ",
+      "basis": {
+        "opacId": "B005215"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
       "publisher": "03 シリーズ 出版社順/あ/岩波書店",
       "groupName": "近代日本文化論",
       "readingPrefix": "キンダイ ニホン ブンカロン",
@@ -7284,6 +8052,90 @@
       },
       "batchId": "F8CD93887DEA",
       "confirmedAt": "2026-12-12T05:05:01.199Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/あ/朝日新聞社",
+      "groupName": "地域からの世界史",
+      "readingPrefix": "チイキ カラ ノ セカイシ",
+      "basis": {
+        "opacId": "B005302"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/KKロングセラーズ",
+      "groupName": "イラストレイテッド日本学",
+      "readingPrefix": "イラストレイテッド ニホンガク",
+      "basis": {
+        "opacId": "B005303"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/弘文堂",
+      "groupName": "写真でみる日本生活図引",
+      "readingPrefix": "シャシン デ ミル ニホン セイカツ ズヒキ",
+      "basis": {
+        "opacId": "B005304"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/講談社",
+      "groupName": "藩史物語",
+      "readingPrefix": "ハンシ モノガタリ",
+      "basis": {
+        "opacId": "B005305"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/あ/朝日新聞社",
+      "groupName": "地域からの世界史",
+      "readingPrefix": "チイキ カラ ノ セカイシ",
+      "basis": {
+        "opacId": "B005352"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/講談社",
+      "groupName": "興亡の世界史",
+      "readingPrefix": "コウボウ ノ セカイシ",
+      "basis": {
+        "opacId": "B005353"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/鹿島研究出版会",
+      "groupName": "お雇い外国人",
+      "readingPrefix": "オヤトイ ガイコクジン",
+      "basis": {
+        "opacId": "B005354"
+      },
+      "batchId": "D453AF3EAC7B",
+      "confirmedAt": "2026-12-17T05:47:42.093Z"
     }
   ]
 }
