@@ -1,5 +1,5 @@
 ---
-title: "Academic Series NEW ASIA 12  祖先祭祀と韓国社会"
+title: "Academic Series NEW ASIA 12 祖先祭祀と韓国社会"
 OPAC_ID: B004722
 aliases:
   - 祖先祭祀と韓国社会
@@ -66,11 +66,12 @@ NDC: "385"
   - "ソウル"
   - "朱子家礼"
   - "孝経"
+書名読み: "アカデミック シリーズ ニュー アジア 12 ソセン サイシ ト カンコク シャカイ"
 内部区分: "03 シリーズ 出版社順/た/第一書房"
 AI生成: true
 ---
 
-# Academic Series NEW ASIA 12  祖先祭祀と韓国社会
+# Academic Series NEW ASIA 12 祖先祭祀と韓国社会
 
 ■ レンジ 専門書, 入門書・概説書
 
