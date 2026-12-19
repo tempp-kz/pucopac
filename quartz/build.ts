@@ -7,6 +7,7 @@ import { GlobbyFilterFunction, isGitIgnored } from "globby"
 import { styleText } from "util"
 import { parseMarkdown } from "./processors/parse"
 import { filterContent } from "./processors/filter"
+import { emitPuko } from "./puko"
 import { emitContent } from "./processors/emit"
 import cfg from "../quartz"
 import { FilePath, joinSegments, slugifyFilePath } from "./util/path"
@@ -95,6 +96,7 @@ async function buildQuartz(argv: Argv, mut: Mutex, clientRefresh: () => void) {
   const filteredContent = filterContent(ctx, parsedFiles)
 
   await emitContent(ctx, filteredContent)
+  await emitPuko(filteredContent, output)
   console.log(
     styleText("green", `Done processing ${markdownPaths.length} files in ${perf.timeSince()}`),
   )

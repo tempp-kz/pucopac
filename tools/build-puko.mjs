@@ -530,7 +530,11 @@ function readingIndexEntry(record, fromRelativePath) {
   return `- ${link}${authorText}`
 }
 
-function makeReadingRowPage(root, row, records, stats) {
+function kanaAnchor(label) {
+  return label === "読み未確認" ? "kana-pending" : "kana-" + label.codePointAt(0).toString(16)
+}
+
+function readingGroups(root, row, records, stats) {
   const rowRecords = directRowRecords(records, root, row)
   if (!rowRecords.length) return null
 
@@ -544,7 +548,7 @@ function makeReadingRowPage(root, row, records, stats) {
       groups.get(placement.heading).push({ record, sortKey: placement.sortKey })
     } else {
       unconfirmed.push(record)
-      if (reading) {
+      if (reading && stats) {
         stats.readingWarnings.push(
           `${record.relativePath}: 読み「${reading}」から${row}行の索引語を特定できません`,
         )
@@ -552,6 +556,15 @@ function makeReadingRowPage(root, row, records, stats) {
     }
   }
 
+  const sections = headings.map((label) => ({ label, count: groups.get(label).length }))
+  if (unconfirmed.length) sections.push({ label: "読み未確認", count: unconfirmed.length })
+  return { rowRecords, headings, groups, unconfirmed, sections }
+}
+
+function makeReadingRowPage(root, row, records, stats) {
+  const grouped = readingGroups(root, row, records, stats)
+  if (!grouped) return null
+  const { rowRecords, headings, groups, unconfirmed, sections } = grouped
   const confirmedCount = rowRecords.length - unconfirmed.length
   const itemLabel = root === AUTHOR_ROOT ? "名" : "冊"
   const readingLabel = root === AUTHOR_ROOT ? "ふりがな" : "書名読み"
@@ -570,17 +583,20 @@ function makeReadingRowPage(root, row, records, stats) {
     `${readingLabel}を確認できたものを先頭のかな別に掲載し、空欄または行と一致しないものを末尾に掲載しています。`,
   ]
 
+  lines.push("", sections.filter(({ count }) => count)
+    .map(({ label }) => `[${label}](#${kanaAnchor(label)})`).join("　・　"))
+
   for (const heading of headings) {
     const headingRecords = groups.get(heading).sort(compareByReading)
     if (!headingRecords.length) continue
-    lines.push("", `## ${heading}　${headingRecords.length}${itemLabel}`, "")
+    lines.push("", `<div id="${kanaAnchor(heading)}"></div>`, "", `## ${heading}　${headingRecords.length}${itemLabel}`, "")
     const pageRelativePath = `${root}/${row}/index.md`
     lines.push(...headingRecords.map(({ record }) => readingIndexEntry(record, pageRelativePath)))
   }
 
   if (unconfirmed.length) {
     unconfirmed.sort((left, right) => naturalCompare(left.title, right.title))
-    lines.push("", `## 読み未確認　${unconfirmed.length}${itemLabel}`, "")
+    lines.push("", `<div id="${kanaAnchor("読み未確認")}"></div>`, "", `## 読み未確認　${unconfirmed.length}${itemLabel}`, "")
     const pageRelativePath = `${root}/${row}/index.md`
     lines.push(...unconfirmed.map((record) => readingIndexEntry(record, pageRelativePath)))
   }
@@ -795,11 +811,38 @@ function makeRootSection(records, root) {
   }
 
   const lines = ["", `### [[${root}/|${root}]]　${rootRecords.length}件`]
-  const cells = sortedFolders(folderCounts).map((folder) => {
-    const target = `${root}/${folder}/`
-    return `[[${target}\\|${folderLabel(folder)}]]　${folderCounts.get(folder)}件`
-  })
-  if (cells.length) lines.push("", ...markdownTable(cells))
+  const folders = sortedFolders(folderCounts)
+  const cell = (folder) => {
+    if (!folderCounts.has(folder)) return ""
+    return `[[${root}/${folder}/\\|${folderLabel(folder)}]]　${folderCounts.get(folder)}件`
+  }
+  if (root === CLASSICS_ROOT) {
+    const layout = ["日本古典 1853年以前", "東洋古典 1840年以前", "西洋古典 1769年以前",
+      null, "東洋法典", "西洋法典"]
+    const extra = folders.filter((folder) => !layout.includes(folder))
+    lines.push("", '<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.6rem 1rem;overflow-wrap:anywhere">')
+    for (const folder of [...layout, ...extra]) {
+      if (!folderCounts.has(folder)) {
+        lines.push("", '<div aria-hidden="true"></div>')
+        continue
+      }
+      lines.push("", '<div>', "", `[[${root}/${folder}/|${folder}]]　${folderCounts.get(folder)}件`, "", "</div>")
+    }
+    lines.push("", "</div>", "")
+  } else if (root === GENERAL_BOOK_ROOT || root === AUTHOR_ROOT) {
+    lines.push("", "| 行・件数 | 読み別 |", "| --- | --- |")
+    for (const folder of folders) {
+      const grouped = KANA_FOLDERS.includes(folder) && readingGroups(root, folder, rootRecords)
+      const links = grouped ? grouped.sections.map(({ label, count }) => {
+        if (!count) return `${label} 0件`
+        const target = `${root}/${folder}/#${kanaAnchor(label)}`
+        return `[[${target}\\|${label} ${count}件]]`
+      }) : []
+      lines.push(`| ${cell(folder)} | ${links.join("　")} |`)
+    }
+  } else if (folders.length) {
+    lines.push("", ...markdownTable(folders.map(cell)))
+  }
   return lines
 }
 
@@ -934,21 +977,25 @@ function makeIndex(records) {
     "",
     "![ぷ庫OPAC](./static/og-image.png)",
     "",
-    "ここは個人書庫の蔵書検索用OPACです。",
-    "目的：僕の資料検索（外出時・創作資料検索時）",
+    "ここは個人書庫の蔵書検索用OPACです。  ",
+    "目的：僕の資料検索（外出時・資料検索時）  ",
     "仕様：",
     "",
-    "> ・書誌・分類・概要等はNotebookLMを用いて所蔵資料から作成しており、誤りを含む可能性があります。",
-    ">",
-    "> 　参考：NotebookLMによるデータ作成過程",
-    ">",
-    "> 　https://note.com/tempp/n/n427ab4ea2324",
+    "> ・NotebookLMを用いて所蔵資料から書誌・分類・概要等を作成しており、誤りを含む可能性があります。",
     ">",
     "> ・出版年は手持ち蔵書の出版年で、増版の場合はその版の出版年を記載しています。",
     ">",
-    "> ・市販雑誌フォルダの所蔵資料を公開しています。",
-    ">",
     "> ・書籍・雑誌の本文・図版は公開していません。",
+    "",
+    "検索方針：",
+    "",
+    "> ・サイドバーの検索窓からの入力は部分一致検索です。",
+    ">",
+    "> ・複数の検索語をスペースで区切ると、すべての語を含む資料を検索できます。",
+    ">",
+    "> ・各書誌の「関連キーワード」をクリックすると、同じ語が「関連キーワード」に登録されている書誌を完全一致で検索します。",
+    ">",
+    "> ・各書誌の「固有名詞」をクリックすると、同じ語が「固有名詞」に登録されている書誌を完全一致で検索します。",
     "",
     "現在の作業進捗状況：",
     "",

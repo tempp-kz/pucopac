@@ -1,0 +1,70 @@
+.pk-find {
+  width: 100%;
+  color: var(--darkgray);
+  font: inherit;
+}
+.pk-find div {
+  display: flex;
+  min-width: 0;
+}
+.pk-find input[type="search"] {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--gray);
+  border-radius: 6px 0 0 6px;
+  background: var(--light);
+  padding: 0.48rem;
+}
+.pk-find button {
+  display: grid;
+  place-items: center;
+  border: none;
+  color: var(--light);
+  background: var(--secondary);
+  border-radius: 0 6px 6px 0;
+  width: 2.7rem;
+  cursor: pointer;
+}
+.pk-find fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.6em;
+  border: 0;
+  padding: 0.4rem 0;
+  margin: 0;
+  min-width: 0;
+  font-size: 0.88rem;
+}
+.pk-find label {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 1.8rem;
+  cursor: pointer;
+}
+.pk-find input[type="radio"] {
+  margin: 0;
+  accent-color: var(--secondary);
+}
+.pk-find a,
+.note-properties a.pk-term {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+@media (max-width: 800px) {
+  #quartz-root .sidebar.left:has(.pk-find) {
+    flex-wrap: wrap;
+  }
+  .pk-find {
+    order: 99;
+    flex: 0 0 100%;
+    margin-top: 0.7rem;
+  }
+  .pk-find fieldset {
+    font-size: 0.8rem;
+  }
+}

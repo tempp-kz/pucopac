@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>蔵書検索 | ぷ庫OPAC</title>
+    <link rel="stylesheet" href="./search.css" />
+  </head>
+  <body data-catalog="CATALOG_JSON">
+    <header>
+      <a href="../" id="home"
+        ><svg
+          viewBox="0 0 36 30"
+          width="32"
+          height="28"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path
+            d="M18 7Q10 1 2 4V24Q10 21 18 27Q26 21 34 24V4Q26 1 18 7V27"
+          /></svg
+        >ぷ庫OPAC</a
+      ><a href="../" id="back">所蔵区分へ戻る ↗</a>
+    </header>
+    <main>
+      <div id="demo" hidden>
+        操作見本　／　公開書誌の例と架空の試験データを使用しています。件数は実際の所蔵数とは異なります。
+      </div>
+      <h1>蔵書検索</h1>
+      <form id="query" role="search">
+        <div class="bar">
+          <input
+            type="search"
+            name="q"
+            aria-label="検索語"
+            placeholder="書名、著者名、キーワードなど"
+          /><button type="submit">検索</button>
+        </div>
+        <div class="options">
+          <fieldset aria-label="検索範囲">
+            <label
+              ><input
+                type="radio"
+                name="scope"
+                value="all"
+                checked
+              />全項目</label
+            ><label
+              ><input
+                type="radio"
+                name="scope"
+                value="k"
+              />キーワードのみ</label
+            ><label
+              ><input type="radio" name="scope" value="n" />固有名詞のみ</label
+            >
+          </fieldset>
+          <label
+            ><select name="match" aria-label="一致方法">
+              <option value="partial">部分一致</option>
+              <option value="exact">完全一致</option>
+            </select></label
+          >
+        </div>
+        <details id="advanced">
+          <summary>詳細検索</summary>
+          <div class="grid">
+            <label>書名・書名読み<input name="title" /></label
+            ><label>著者名・ふりがな<input name="author" /></label
+            ><label>出版社<input name="publisher" /></label
+            ><label>NDC<input name="ndc" placeholder="例　210" /></label
+            ><label>関連キーワード<input name="keyword" /></label
+            ><label>固有名詞<input name="name" /></label>
+            <label
+              >出版年（開始）<input
+                name="from"
+                inputmode="numeric"
+                placeholder="例　1980" /></label
+            ><label
+              >出版年（終了）<input
+                name="to"
+                inputmode="numeric"
+                placeholder="例　2000"
+            /></label>
+          </div>
+          <p>
+            入力した項目をすべて満たす資料を探します。出版年は両端を含みます。
+          </p>
+          <div class="actions">
+            <button type="button" id="clear">条件をクリア</button
+            ><button type="submit">この条件で検索</button>
+          </div>
+        </details>
+        <p class="guide">
+          スペースで「すべて含む」　例　日本 歴史　／　いずれか　日本 OR
+          中国　／　除外　日本 -戦争<br />空白を含む語は「"日本の歴史
+          1"」のように半角の引用符で囲んでください。
+        </p>
+      </form>
+      <p role="status" id="msg">検索データを読み込んでいます。</p>
+      <section id="results" hidden>
+        <div id="tabs">
+          <button data-group="book"></button
+          ><button data-group="author"></button>
+        </div>
+        <div class="summary">
+          <strong id="count" aria-live="polite"></strong
+          ><label
+            >表示件数
+            <select id="size">
+              <option>20</option>
+              <option>50</option>
+              <option>100</option>
+            </select></label
+          >
+        </div>
+        <nav aria-label="上のページ移動"></nav>
+        <ol id="hits"></ol>
+        <nav aria-label="下のページ移動"></nav>
+      </section>
+    </main>
+    <script src="./search.js"></script>
+  </body>
+</html>
