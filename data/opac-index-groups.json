@@ -40,18 +40,6 @@
     {
       "kind": "magazine",
       "publisher": "",
-      "titlePrefix": "現代のエスプリ別冊 S61.11",
-      "groupName": "現代のエスプリ別冊",
-      "readingPrefix": "ゲンダイ ノ エスプリ ベッサツ",
-      "basis": {
-        "opacId": "B003189"
-      },
-      "batchId": "60556542812F",
-      "confirmedAt": "2026-11-07T06:20:40.957Z"
-    },
-    {
-      "kind": "magazine",
-      "publisher": "",
       "titlePrefix": "現代農業増刊1996",
       "groupName": "現代農業増刊",
       "readingPrefix": "ゲンダイ ノウギョウ ゾウカン",
@@ -60,6 +48,18 @@
       },
       "batchId": "60556542812F",
       "confirmedAt": "2026-11-07T06:20:40.957Z"
+    },
+    {
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "現代のエスプリ別冊",
+      "readingPrefix": "ゲンダイ ノ エスプリ ベッサツ",
+      "basis": {
+        "opacId": "B003189"
+      },
+      "batchId": "60556542812F",
+      "confirmedAt": "2026-11-07T06:20:40.957Z",
+      "match": "item"
     },
     {
       "match": "item",
@@ -1217,8 +1217,8 @@
       "match": "item",
       "kind": "magazine",
       "publisher": "",
-      "groupName": "歴史と旅",
-      "readingPrefix": "レキシ ト タビ",
+      "groupName": "歴史と旅臨時増刊",
+      "readingPrefix": "レキシ ト タビ リンジ ゾウカン",
       "basis": {
         "opacId": "B003295"
       },
@@ -1721,8 +1721,8 @@
       "match": "item",
       "kind": "magazine",
       "publisher": "",
-      "groupName": "歴史読本臨時増刊 歴史百科シリーズ",
-      "readingPrefix": "レキシ ドクホン リンジ ゾウカン レキシ ヒャッカ シリーズ",
+      "groupName": "歴史読本臨時増刊",
+      "readingPrefix": "レキシ ドクホン リンジ ゾウカン",
       "basis": {
         "opacId": "B003337"
       },
@@ -3252,6 +3252,90 @@
       },
       "batchId": "5AEFEBC44616",
       "confirmedAt": "2026-12-18T02:25:18.941Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "NHK人間大学",
+      "readingPrefix": "エヌエイチケー ニンゲン ダイガク",
+      "basis": {
+        "opacId": "B005416"
+      },
+      "batchId": "4BDA3AF37A3B",
+      "confirmedAt": "2026-12-23T09:18:43.614Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "大分縣地方史",
+      "readingPrefix": "オオイタケン チホウシ",
+      "basis": {
+        "opacId": "B005512"
+      },
+      "batchId": "4BDA3AF37A3B",
+      "confirmedAt": "2026-12-23T09:18:43.614Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "海路",
+      "readingPrefix": "カイロ",
+      "basis": {
+        "opacId": "B005513"
+      },
+      "batchId": "4BDA3AF37A3B",
+      "confirmedAt": "2026-12-23T09:18:43.614Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "口承文藝研究",
+      "readingPrefix": "コウショウ ブンゲイ ケンキュウ",
+      "basis": {
+        "opacId": "B005514"
+      },
+      "batchId": "4BDA3AF37A3B",
+      "confirmedAt": "2026-12-23T09:18:43.614Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "口承文藝研究",
+      "readingPrefix": "コウショウ ブンゲイ ケンキュウ",
+      "basis": {
+        "opacId": "B005515"
+      },
+      "batchId": "4BDA3AF37A3B",
+      "confirmedAt": "2026-12-23T09:18:43.614Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "國文學 解釈と教材の研究",
+      "readingPrefix": "コクブンガク カイシャク ト キョウザイ ノ ケンキュウ",
+      "basis": {
+        "opacId": "B005516"
+      },
+      "batchId": "4BDA3AF37A3B",
+      "confirmedAt": "2026-12-23T09:18:43.614Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "國文學 解釈と教材の研究",
+      "readingPrefix": "コクブンガク カイシャク ト キョウザイ ノ ケンキュウ",
+      "basis": {
+        "opacId": "B005517"
+      },
+      "batchId": "4BDA3AF37A3B",
+      "confirmedAt": "2026-12-23T09:18:43.614Z"
     },
     {
       "match": "item",
