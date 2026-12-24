@@ -3339,6 +3339,582 @@
     },
     {
       "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "宗教研究",
+      "readingPrefix": "シュウキョウ ケンキュウ",
+      "basis": {
+        "opacId": "B005518"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "宗教研究",
+      "readingPrefix": "シュウキョウ ケンキュウ",
+      "basis": {
+        "opacId": "B005519"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "宗教民俗研究",
+      "readingPrefix": "シュウキョウ ミンゾク ケンキュウ",
+      "basis": {
+        "opacId": "B005520"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "説話・伝承学",
+      "readingPrefix": "セツワ デンショウガク",
+      "basis": {
+        "opacId": "B005521"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "説話・伝承学",
+      "readingPrefix": "セツワ デンショウガク",
+      "basis": {
+        "opacId": "B005522"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "説話・伝承学",
+      "readingPrefix": "セツワ デンショウガク",
+      "basis": {
+        "opacId": "B005523"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "中国考古学",
+      "readingPrefix": "チュウゴク コウコガク",
+      "basis": {
+        "opacId": "B005524"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "中国考古学",
+      "readingPrefix": "チュウゴク コウコガク",
+      "basis": {
+        "opacId": "B005525"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "中国考古学",
+      "readingPrefix": "チュウゴク コウコガク",
+      "basis": {
+        "opacId": "B005526"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "帝京大学山梨文化財研究所研究報告",
+      "readingPrefix": "テイキョウ ダイガク ヤマナシ ブンカザイ ケンキュウジョ ケンキュウ ホウコク",
+      "basis": {
+        "opacId": "B005527"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本のこころ",
+      "readingPrefix": "ニホン ノ ココロ",
+      "basis": {
+        "opacId": "B005528"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本の美学",
+      "readingPrefix": "ニホン ノ ビガク",
+      "basis": {
+        "opacId": "B005529"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本の美学",
+      "readingPrefix": "ニホン ノ ビガク",
+      "basis": {
+        "opacId": "B005530"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本思想史学",
+      "readingPrefix": "ニホン シソウシガク",
+      "basis": {
+        "opacId": "B005531"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本中国考古学会会報",
+      "readingPrefix": "ニホン チュウゴク コウコ ガッカイ カイホウ",
+      "basis": {
+        "opacId": "B005532"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本中国考古学会会報",
+      "readingPrefix": "ニホン チュウゴク コウコ ガッカイ カイホウ",
+      "basis": {
+        "opacId": "B005533"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本中国考古学会会報",
+      "readingPrefix": "ニホン チュウゴク コウコ ガッカイ カイホウ",
+      "basis": {
+        "opacId": "B005534"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本風俗史学会会誌",
+      "readingPrefix": "ニホン フウゾクシ ガッカイ カイシ",
+      "basis": {
+        "opacId": "B005535"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005536"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005537"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005538"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005539"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005540"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005541"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005542"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005543"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005544"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005545"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005546"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005547"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005548"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005549"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本民俗学",
+      "readingPrefix": "ニホン ミンゾクガク",
+      "basis": {
+        "opacId": "B005550"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "日本歴史",
+      "readingPrefix": "ニホン レキシ",
+      "basis": {
+        "opacId": "B005551"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "比較日本文化研究",
+      "readingPrefix": "ヒカク ニホン ブンカ ケンキュウ",
+      "basis": {
+        "opacId": "B005552"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "富士山文化研究",
+      "readingPrefix": "フジサン ブンカ ケンキュウ",
+      "basis": {
+        "opacId": "B005553"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "風俗史学",
+      "readingPrefix": "フウゾク シガク",
+      "basis": {
+        "opacId": "B005554"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "風俗史学",
+      "readingPrefix": "フウゾク シガク",
+      "basis": {
+        "opacId": "B005555"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "風俗史学",
+      "readingPrefix": "フウゾク シガク",
+      "basis": {
+        "opacId": "B005556"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "民俗学評論",
+      "readingPrefix": "ミンゾクガク ヒョウロン",
+      "basis": {
+        "opacId": "B005558"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "民俗宗教",
+      "readingPrefix": "ミンゾク シュウキョウ",
+      "basis": {
+        "opacId": "B005559"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "民俗文化研究",
+      "readingPrefix": "ミンゾク ブンカ ケンキュウ",
+      "basis": {
+        "opacId": "B005560"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "横浜開港資料館紀要",
+      "readingPrefix": "ヨコハマ カイコウ シリョウカン キヨウ",
+      "basis": {
+        "opacId": "B005561"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "歴史と旅",
+      "readingPrefix": "レキシ ト タビ",
+      "basis": {
+        "opacId": "B005562"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "歴史公論",
+      "readingPrefix": "レキシ コウロン",
+      "basis": {
+        "opacId": "B005563"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "歴史読本",
+      "readingPrefix": "レキシ ドクホン",
+      "basis": {
+        "opacId": "B005564"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "歴史読本別冊 最前線シリーズ",
+      "readingPrefix": "レキシドクホンベッサツサイゼンセンシリーズ",
+      "basis": {
+        "opacId": "B005565"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "magazine",
+      "publisher": "",
+      "groupName": "歴史読本",
+      "readingPrefix": "レキシ ドクホン",
+      "basis": {
+        "opacId": "B005634"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
       "kind": "series",
       "publisher": "03 シリーズ 出版社順/な/日本放送出版協会",
       "groupName": "NHK 歴史への招待",
@@ -7204,6 +7780,162 @@
     {
       "match": "item",
       "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002267"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002268"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002269"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002270"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002271"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002272"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002273"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002274"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002275"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002276"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002277"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央公論社",
+      "groupName": "日本の歴史(中公文庫)",
+      "readingPrefix": "ニホン ノ レキシ チュウコウ ブンコ",
+      "basis": {
+        "opacId": "B002278"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/た/中央法規",
+      "groupName": "新・社会福祉士養成講座",
+      "readingPrefix": "シン シャカイ フクシシ ヨウセイ コウザ",
+      "basis": {
+        "opacId": "B002279"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
       "publisher": "03 シリーズ 出版社順/あ/岩崎美術社",
       "groupName": "民俗民芸双書",
       "readingPrefix": "ミンゾク ミンゲイ ソウショ",
@@ -9372,6 +10104,186 @@
       },
       "batchId": "5AEFEBC44616",
       "confirmedAt": "2026-12-18T02:25:18.941Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/新泉社",
+      "groupName": "遺跡を学ぶ",
+      "readingPrefix": "イセキ ヲ マナブ",
+      "basis": {
+        "opacId": "B005417"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/あ/医歯薬出版",
+      "groupName": "臨床工学講座",
+      "readingPrefix": "リンショウ コウガク コウザ",
+      "basis": {
+        "opacId": "B005566"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/あ/朝日新聞社",
+      "groupName": "朝日新聞１００年の記事にみる",
+      "readingPrefix": "アサヒ シンブン 100ネン ノ キジ ニ ミル",
+      "basis": {
+        "opacId": "B005567"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/学研",
+      "groupName": "戦略戦術兵器事典",
+      "readingPrefix": "センリャク センジュツ ヘイキ ジテン",
+      "basis": {
+        "opacId": "B005568"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/学研",
+      "groupName": "歴群ひみつシリーズ",
+      "readingPrefix": "レキグン ヒミツ シリーズ",
+      "basis": {
+        "opacId": "B005569"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/学研",
+      "groupName": "歴史群像シリーズ",
+      "readingPrefix": "レキシ グンゾウ シリーズ",
+      "basis": {
+        "opacId": "B005570"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/講談社",
+      "groupName": "日本の古典",
+      "readingPrefix": "ニホン ノ コテン",
+      "basis": {
+        "opacId": "B005571"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/か/鹿島研究出版会",
+      "groupName": "物語 ものの建築史",
+      "readingPrefix": "モノガタリ モノ ノ ケンチクシ",
+      "basis": {
+        "opacId": "B005572"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/小学館",
+      "groupName": "日本史の社会集団",
+      "readingPrefix": "ニホンシ ノ シャカイ シュウダン",
+      "basis": {
+        "opacId": "B005573"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/草思社",
+      "groupName": "日本人はどのように建造物をつくってきたか",
+      "readingPrefix": "ニホンジン ハ ドノヨウニ ケンゾウブツ ヲ ツクッテ キタカ",
+      "basis": {
+        "opacId": "B005574"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/草思社",
+      "groupName": "日本人はどのように建造物をつくってきたか",
+      "readingPrefix": "ニホンジン ハ ドノヨウニ ケンゾウブツ ヲ ツクッテ キタカ",
+      "basis": {
+        "opacId": "B005575"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/草思社",
+      "groupName": "日本人はどのように建造物をつくってきたか",
+      "readingPrefix": "ニホンジン ハ ドノヨウニ ケンゾウブツ ヲ ツクッテ キタカ",
+      "basis": {
+        "opacId": "B005576"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/草思社",
+      "groupName": "日本人はどのように建造物をつくってきたか",
+      "readingPrefix": "ニホンジン ハ ドノヨウニ ケンゾウブツ ヲ ツクッテ キタカ",
+      "basis": {
+        "opacId": "B005577"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/草思社",
+      "groupName": "日本人はどのように建造物をつくってきたか",
+      "readingPrefix": "ニホンジン ハ ドノヨウニ ケンゾウブツ ヲ ツクッテ キタカ",
+      "basis": {
+        "opacId": "B005578"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
+    },
+    {
+      "match": "item",
+      "kind": "series",
+      "publisher": "03 シリーズ 出版社順/さ/小学館",
+      "groupName": "小学館の謎解き古代史シリーズ",
+      "readingPrefix": "ショウガクカン ノ ナゾトキ コダイシ シリーズ",
+      "basis": {
+        "opacId": "B005635"
+      },
+      "batchId": "10EB49329F8E",
+      "confirmedAt": "2026-12-24T08:35:17.636Z"
     }
   ]
 }
